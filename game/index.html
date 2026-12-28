@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>City Racer — سباق المدينة</title><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas>
+<div class="hud" id="info"></div><div class="hud" id="msg"></div>
+<div class="hud" id="speed">0 <small>km/h</small></div>
+<canvas id="map" width="170" height="170"></canvas>
+<div id="start"><h1>🏎️ سباق المدينة</h1>
+<p>سوق في مدينة مفتوحة، عدّي على النقط المضيئة بالترتيب وكمل ٣ لفات بأسرع وقت.<br>
+<kbd>W</kbd>/<kbd>↑</kbd> بنزين &nbsp; <kbd>S</kbd>/<kbd>↓</kbd> فرامل/رجوع &nbsp; <kbd>A</kbd><kbd>D</kbd> دريكسيون<br>
+<kbd>Space</kbd> هاند بريك (دريفت) &nbsp; <kbd>C</kbd> كاميرا &nbsp; <kbd>R</kbd> إعادة للطريق &nbsp; <kbd>M</kbd> صوت</p>
+<button id="go">ابدأ السباق ▶</button></div>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script>
+<script type="module" src="game.js"></script>
+</body></html>
